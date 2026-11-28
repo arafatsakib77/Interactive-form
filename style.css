@@ -24,13 +24,13 @@
  .container{
     background-color: beige;
     border-radius: 27px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.36);
     position : relative;
     overflow: hidden;
     width: 768px;
     max-width: 100%;
     min-height: 480px;
-    gap: 8px;
+    gap: 7px;
  }
 
  .container p{
@@ -46,7 +46,7 @@
     }
     .container a{
         color: #444;
-        font-size: 13px;
+        font-size: 12px;
         text-decoration: none;
         margin: 14px 0 10px;
 
